@@ -1,4 +1,7 @@
-![Nilesh Dokuparthi • Java, backend systems and cloud](./night-shift.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./trefoil.png">
+  <img width="100%" src="./trefoil.gif" alt="Nilesh Dokuparthi — Java, Cloud, Backend Systems and API Security">
+</picture>
 
 I’m **Nilesh**. I build Java backends and explore what happens between an incoming request and a database write. Two questions keep coming up in my projects. Who’s allowed to make this change? What happens if the same request arrives twice?
 
