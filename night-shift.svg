@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270">
+<title>Nilesh Dokuparthi — Backend and Cloud</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b102b"/><stop offset="1" stop-color="#653985"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe794"/><stop offset="1" stop-color="#ff527d"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#090f22"/><stop offset=".42" stop-color="#090f22" stop-opacity=".96"/><stop offset=".74" stop-color="#090f22" stop-opacity="0"/></linearGradient>
+<clipPath id="disc"><circle cx="798" cy="134" r="95"/></clipPath>
+</defs>
+<rect width="1000" height="270" fill="url(#sky)"/>
+<g fill="#e1dcff">
+<circle cx="931" cy="70" r="1"/>
+<circle cx="641" cy="18" r="0.7"/>
+<circle cx="700" cy="138" r="1"/>
+<circle cx="698" cy="95" r="1"/>
+<circle cx="627" cy="63" r="0.7"/>
+<circle cx="942" cy="18" r="1.4"/>
+<circle cx="520" cy="108" r="1"/>
+<circle cx="493" cy="112" r="1"/>
+<circle cx="452" cy="122" r="1"/>
+<circle cx="580" cy="86" r="1.4"/>
+<circle cx="672" cy="134" r="0.7"/>
+<circle cx="541" cy="100" r="1"/>
+<circle cx="478" cy="135" r="0.7"/>
+<circle cx="614" cy="117" r="1.4"/>
+<circle cx="595" cy="67" r="1.4"/>
+<circle cx="492" cy="44" r="1.4"/>
+<circle cx="455" cy="115" r="0.7"/>
+<circle cx="794" cy="146" r="1.4"/>
+<circle cx="865" cy="16" r="1"/>
+<circle cx="888" cy="119" r="1"/>
+<circle cx="452" cy="92" r="0.7"/>
+<circle cx="711" cy="45" r="1"/>
+<circle cx="805" cy="132" r="0.7"/>
+<circle cx="969" cy="63" r="0.7"/>
+<circle cx="652" cy="125" r="1.4"/>
+<circle cx="533" cy="85" r="1"/>
+<circle cx="498" cy="100" r="1"/>
+<circle cx="557" cy="77" r="1"/>
+<circle cx="524" cy="76" r="1"/>
+<circle cx="914" cy="72" r="1.4"/>
+<circle cx="560" cy="149" r="0.7"/>
+<circle cx="731" cy="55" r="1"/>
+<circle cx="995" cy="30" r="0.7"/>
+<circle cx="498" cy="95" r="0.7"/>
+<circle cx="743" cy="24" r="0.7"/>
+<circle cx="873" cy="105" r="1.4"/>
+<circle cx="911" cy="0" r="0.7"/>
+<circle cx="800" cy="3" r="1.4"/>
+<circle cx="634" cy="58" r="1"/>
+<circle cx="636" cy="84" r="1"/>
+<circle cx="504" cy="88" r="0.7"/>
+<circle cx="627" cy="16" r="0.7"/>
+<circle cx="741" cy="59" r="0.7"/>
+<circle cx="913" cy="122" r="0.7"/>
+<circle cx="678" cy="94" r="1"/>
+<circle cx="471" cy="125" r="0.7"/>
+<circle cx="759" cy="136" r="1"/>
+<circle cx="658" cy="111" r="1"/>
+<circle cx="648" cy="130" r="0.7"/>
+<circle cx="780" cy="145" r="1.4"/>
+<circle cx="499" cy="58" r="0.7"/>
+<circle cx="920" cy="20" r="0.7"/>
+<circle cx="884" cy="81" r="1"/>
+<circle cx="484" cy="32" r="0.7"/>
+<circle cx="850" cy="22" r="1"/>
+<circle cx="649" cy="42" r="1.4"/>
+<circle cx="460" cy="47" r="1"/>
+<circle cx="491" cy="148" r="1.4"/>
+<circle cx="973" cy="113" r="1.4"/>
+<circle cx="491" cy="56" r="1"/>
+<circle cx="993" cy="51" r="0.7"/>
+<circle cx="999" cy="113" r="1"/>
+<circle cx="777" cy="128" r="0.7"/>
+<circle cx="841" cy="48" r="0.7"/>
+<circle cx="448" cy="89" r="0.7"/>
+</g>
+<g clip-path="url(#disc)">
+<rect x="700" y="39" width="196" height="190" fill="url(#sun)"/>
+<path stroke="#30204b" d="M700 105h200m-200 12h200m-200 12h200" stroke-width="3"/>
+<path stroke="#392353" d="M700 142h200m-200 13h200m-200 13h200m-200 13h200" stroke-width="6"/>
+</g>
+<path fill="#493575" d="M400 206 610 97 720 168 746 153 791 184 910 105 1000 158V270H400Z"/>
+<path fill="#231f50" d="M400 180 590 120 694 182 722 174 800 211 922 143 946 156 1000 101V270H400Z"/>
+<path fill="#101431" d="M0 150H572L710 211H865L1000 167V270H0Z"/>
+<g stroke="#8262db" opacity=".65">
+<path d="M647.2 211L-400 270"/>
+<path d="M658.2 211L-308 270"/>
+<path d="M669.3 211L-216 270"/>
+<path d="M680.3 211L-124 270"/>
+<path d="M691.4 211L-32 270"/>
+<path d="M702.4 211L60 270"/>
+<path d="M713.4 211L152 270"/>
+<path d="M724.5 211L244 270"/>
+<path d="M735.5 211L336 270"/>
+<path d="M746.6 211L428 270"/>
+<path d="M757.6 211L520 270"/>
+<path d="M768.6 211L612 270"/>
+<path d="M779.7 211L704 270"/>
+<path d="M790.7 211L796 270"/>
+<path d="M801.8 211L888 270"/>
+<path d="M812.8 211L980 270"/>
+<path d="M823.8 211L1072 270"/>
+<path d="M834.9 211L1164 270"/>
+<path d="M845.9 211L1256 270"/>
+<path d="M857.0 211L1348 270"/>
+<path d="M868.0 211L1440 270"/>
+<path d="M879.0 211L1532 270"/>
+<path d="M0 211H1000M0 216H1000M0 224H1000M0 237H1000M0 258H1000"/>
+</g>
+<rect width="1000" height="270" fill="url(#fade)"/>
+<g font-family="monospace" fill="#6ef2d4">
+<text x="52" y="78" font-size="21">nilesh@github:~$ whoami</text>
+<text x="49" y="149" font-family="Arial, sans-serif" font-weight="bold" font-size="58" letter-spacing="-2" fill="#fff">Nilesh Dokuparthi</text>
+<text x="52" y="201" font-size="22" fill="#d2ccef">Java / Backend systems / Cloud</text>
+<rect x="465" y="183" width="12" height="22"/>
+</g></svg>
