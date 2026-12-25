@@ -7,7 +7,6 @@
 
 - 👯 I’m looking to collaborate on **Cloud Native Projects**
 
-- 🤝 I’m looking for help with **DevOps**
 
 - 📫 How to reach me **dnileshmohan@gmail.com**
 
