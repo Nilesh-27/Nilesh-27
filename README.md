@@ -44,6 +44,51 @@ Can someone read a document at a higher clearance level? Can they write to a low
 
 **Java · Spring Boot · Keycloak**
 
+## `~/on-call` · Can you fix the 502?
+
+**02:17 UTC** · A simulated incident inspired by SentinelHR
+
+You’ve just moved NGINX and Spring Boot into separate Docker Compose services on the same network. The app is healthy, but every request through NGINX fails.
+
+```console
+$ curl -s -o /dev/null -w "%{http_code}" https://hr.example.com/employees
+502
+$ docker compose logs --tail=1 nginx
+nginx | connect() failed (111: Connection refused) while connecting to upstream, upstream: "http://127.0.0.1:8080/employees"
+$ docker compose logs --tail=1 api
+api   | Tomcat started on port 8080 (http)
+```
+
+**What would you try first?** Open a choice to see the outcome.
+
+<details>
+<summary>A · Give Spring Boot another 30 seconds to respond</summary>
+
+**Still 502.** The connection was refused immediately. A longer timeout helps when the upstream is slow. Here, the first clue is the address NGINX is calling.
+
+</details>
+
+<details>
+<summary>B · Change the upstream address to the Compose service name</summary>
+
+**200 OK.** Inside the NGINX container, `127.0.0.1` points back to NGINX’s own container. Docker’s internal DNS resolves `api` to the Spring Boot service.
+
+```diff
+- proxy_pass http://127.0.0.1:8080;
++ proxy_pass http://api:8080;
+```
+
+After reloading NGINX, verify the same request through the public endpoint. I’d add that check to deployment so a healthy app can’t hide a broken route.
+
+</details>
+
+<details>
+<summary>C · Renew the TLS certificate</summary>
+
+**Still 502.** The client already completed the TLS handshake and received an HTTP response. The log points to the next connection, from NGINX to Spring Boot.
+
+</details>
+
 ## `~/collaborate`
 
 I’m looking for cloud-native projects where I can work on APIs, deployment, or access control. [Tell me what you’re building →](mailto:dnileshmohan@gmail.com)
