@@ -9,7 +9,7 @@ I’m **Nilesh**. I build Java backends and explore what happens between an inco
 
 ## `~/projects`
 
-### [Nexus](https://github.com/Nilesh-27/nexus) · Order and logistics backend
+### [Nexus](https://github.com/Nilesh-27/nexus) · Order and logistic backend
 
 I’m building Nexus as a modular monolith. Orders and logistics share one deployment, so I can work on the boundaries between them before taking on the cost of running separate services.
 
